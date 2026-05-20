@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QA Master - Engenharia Reversa</title>
+  <style>
+    :root {
+      --bg: #F0F5FA;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --brand: linear-gradient(135deg, #9A1BFF 0%, #7B1CE5 40%, #4F46E5 100%);
+      --ok: #16A34A;
+      --warn: #F59E0B;
+      --risk: #DC2626;
+    }
+    body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { width: min(1200px, 92vw); margin: 22px auto; }
+    .hero { background: var(--brand); color: #fff; border-radius: 12px; padding: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-top: 12px; }
+    .muted { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+    .metric { border: 1px solid var(--border); border-radius: 10px; padding: 10px; background: #fff; }
+    .metric strong { font-size: 28px; display: block; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #F8FAFC; }
+    .badge { border: 1px solid; border-radius: 999px; padding: 2px 8px; font-size: 12px; }
+    .ok { color: var(--ok); border-color: var(--ok); }
+    .warn { color: var(--warn); border-color: var(--warn); }
+    .risk { color: var(--risk); border-color: var(--risk); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Engenharia Reversa - QA Master</h1>
+      <p>Projeto: <strong>[PROJETO]</strong> | Dominio: <strong>[DOMINIO]</strong> | Versao: <strong>v1</strong></p>
+    </section>
+
+    <section class="card">
+      <h2>Resumo executivo</h2>
+      <div class="grid">
+        <div class="metric"><span class="muted">Telas mapeadas</span><strong>[XX]</strong></div>
+        <div class="metric"><span class="muted">Endpoints mapeados</span><strong>[XX]</strong></div>
+        <div class="metric"><span class="muted">Regras criticas</span><strong>[XX]</strong></div>
+        <div class="metric"><span class="muted">Lacunas de teste</span><strong>[XX]</strong></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>KPI executivo (obrigatorio)</h2>
+      <table>
+        <thead>
+          <tr><th>KPI</th><th>Formula</th><th>Resultado</th><th>Meta</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cobertura de rastreabilidade</td><td>cenarios com referencia tecnica / total de cenarios</td><td>[XX%]</td><td>>= 95%</td></tr>
+          <tr><td>Cobertura de risco alto</td><td>riscos altos cobertos / total de riscos altos</td><td>[XX%]</td><td>100%</td></tr>
+          <tr><td>Prontidao para automacao</td><td>cenarios prontos / total de cenarios</td><td>[XX%]</td><td>>= 90%</td></tr>
+          <tr><td>Lacunas criticas</td><td>lacunas criticas abertas</td><td>[XX]</td><td><= 3</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Mapa funcional</h2>
+      <ul>
+        <li>[Jornada 1]</li>
+        <li>[Jornada 2]</li>
+        <li>[Jornada 3]</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Mapa tecnico</h2>
+      <table>
+        <thead>
+          <tr><th>Componente</th><th>Regra/Responsabilidade</th><th>Referencia tecnica</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>[Tela/API]</td><td>[Descricao]</td><td>[arquivo + funcao + endpoint]</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Matriz de risco</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Risco</th><th>Impacto</th><th>Probabilidade</th><th>Prioridade</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>RK-01</td><td>[Descricao]</td><td>Alto</td><td>Media</td><td><span class="badge risk">Critica</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Lacunas e proximos passos</h2>
+      <p class="muted">Liste os gaps encontrados e a recomendacao para plano de testes.</p>
+    </section>
+  </main>
+</body>
+</html>

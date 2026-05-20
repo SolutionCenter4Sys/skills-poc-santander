@@ -1,0 +1,28 @@
+---
+description: "POC Bradesco - Guardrail de realismo para CPF/CNPJ/CEP/Telefone em massa DataForge."
+alwaysApply: false
+---
+
+# GR-04 - DataForge (Dados Brasileiros Realistas)
+
+## Regras mestras
+
+1. CPF e CNPJ devem ser matematicamente validos.
+2. CEP deve ser coerente com UF/cidade informada.
+3. Telefone deve usar DDD valido e formato brasileiro.
+4. Moeda no formato brasileiro (`1.250,00`).
+5. Data no formato `dd/MM/yyyy`.
+
+## Proibicoes
+
+- sequencias obvias (`123...`, `987...`)
+- digitos repetidos (`111...`, `000...`)
+- nomes e empresas genericas sem contexto
+- massas sem coerencia com o cenario
+
+## Checklist antes de salvar
+
+- [ ] dados validos para cenarios positivos
+- [ ] dados de erro para cenarios negativos
+- [ ] casos de limite representados
+- [ ] mascaras e formatos corretos

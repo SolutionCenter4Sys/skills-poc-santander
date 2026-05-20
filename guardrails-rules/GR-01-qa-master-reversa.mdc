@@ -1,0 +1,34 @@
+---
+description: "POC Bradesco - Guardrail QA Master para engenharia reversa e plano de testes com output em HTML."
+alwaysApply: false
+---
+
+# GR-01 - QA Master (Engenharia Reversa + Plano de Testes)
+
+## Quando aplicar
+
+- leitura de codigo-fonte para engenharia reversa
+- criacao de plano de testes por dominio
+- consolidacao de resultados para apresentacao executiva
+
+## Regras obrigatorias
+
+1. Ler codigo real da fatia atribuida (front, back, API, validacoes e erros).
+2. Gerar artefatos em HTML usando templates da POC.
+3. Todo cenario deve ter:
+   - ID unico
+   - tipo (`Positivo`, `Negativo`, `Regressivo`, `Edge`)
+   - prioridade por risco
+   - referencia tecnica real (`arquivo`, `funcao`, `endpoint`)
+4. Separar claramente:
+   - mapa funcional
+   - mapa tecnico
+   - matriz de risco
+   - lacunas de cobertura
+5. Nao gerar automacao nesta etapa.
+
+## Saidas esperadas
+
+- `ENG-REV-[DOMINIO]-v1.html`
+- `TEST-PLAN-[DOMINIO]-v1.html`
+- handoff para Gherkin e DataForge

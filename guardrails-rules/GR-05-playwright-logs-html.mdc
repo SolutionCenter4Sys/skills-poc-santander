@@ -1,0 +1,27 @@
+---
+description: "POC Bradesco - Guardrail de execucao E2E com logs e evidencias consolidadas em HTML."
+alwaysApply: false
+---
+
+# GR-05 - Execucao, Logs e HTML Final
+
+## Regras obrigatorias
+
+1. Logs padronizados por cenario (inicio, passos, sucesso/falha, fim).
+2. Cada cenario deve informar ID no titulo.
+3. Gerar evidencia visual (screenshot) por cenario critico.
+4. Publicar relatorio final em HTML com:
+   - `passed`, `failed`, `skipped`
+   - tempo total
+   - cenarios executados e catalogados
+   - massa atendida
+   - confirmacao de rastreabilidade
+
+## Nome recomendado
+
+- `RELATORIO-EXECUCAO-[DOMINIO]-v1.html`
+
+## Proibido
+
+- finalizar sem relatorio HTML
+- resultado sem rastreabilidade para cenario/massa

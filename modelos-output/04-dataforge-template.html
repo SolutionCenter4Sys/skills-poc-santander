@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DataForge - Massa de Dados</title>
+  <style>
+    :root {
+      --bg: #F0F5FA;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --brand: linear-gradient(135deg, #9A1BFF 0%, #7B1CE5 40%, #4F46E5 100%);
+      --ok: #16A34A;
+      --warn: #F59E0B;
+      --err: #DC2626;
+    }
+    body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { width: min(1300px, 94vw); margin: 22px auto; }
+    .hero { background: var(--brand); color: #fff; border-radius: 12px; padding: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #F8FAFC; }
+    .badge { border: 1px solid; border-radius: 999px; padding: 2px 8px; font-size: 12px; }
+    .ok { color: var(--ok); border-color: var(--ok); }
+    .warn { color: var(--warn); border-color: var(--warn); }
+    .err { color: var(--err); border-color: var(--err); }
+    code { font-family: ui-monospace, Consolas, monospace; background: #F8FAFC; border: 1px solid var(--border); padding: 1px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>DataForge - Estrategia de Massa</h1>
+      <p>Projeto: <strong>[PROJETO]</strong> | Versao: <strong>v1</strong> | Dominio: <strong>[DOMINIO]</strong></p>
+    </section>
+
+    <section class="card">
+      <h2>Resumo da massa</h2>
+      <p>
+        <span class="badge ok">Valida: [XX]</span>
+        <span class="badge err">Invalida: [XX]</span>
+        <span class="badge warn">Limite: [XX]</span>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>KPI do DataForge (obrigatorio)</h2>
+      <table>
+        <thead>
+          <tr><th>KPI</th><th>Formula</th><th>Resultado</th><th>Meta</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cobertura de massa por cenario</td><td>cenarios com massa / total de cenarios</td><td>[XX%]</td><td>100%</td></tr>
+          <tr><td>Cobertura de negativos</td><td>cenarios negativos com massa invalida / total de negativos</td><td>[XX%]</td><td>100%</td></tr>
+          <tr><td>Validade de dados BR</td><td>registros validos CPF/CNPJ/CEP/telefone / total verificado</td><td>[XX%]</td><td>>= 98%</td></tr>
+          <tr><td>Prontidao para automacao</td><td>cenarios com constante + pre-condicao / total</td><td>[XX%]</td><td>>= 95%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Matriz cenario x massa</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID Cenario</th>
+            <th>Constante</th>
+            <th>Tipo de massa</th>
+            <th>Campos chave</th>
+            <th>Formato/mascara</th>
+            <th>Pre-condicoes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>R-01</td>
+            <td><code>dadosR01</code></td>
+            <td>valida</td>
+            <td>objetivo, valor, categoria</td>
+            <td>data dd/MM/yyyy, moeda pt-BR</td>
+            <td>perfil colaborador + auth valida</td>
+          </tr>
+          <tr>
+            <td>N-01</td>
+            <td><code>dadosN01</code></td>
+            <td>invalida</td>
+            <td>campo obrigatorio vazio</td>
+            <td>string vazia</td>
+            <td>validacao de formulario habilitada</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Checklist de realismo (Brasil)</h2>
+      <ul>
+        <li>[ ] CPF/CNPJ validos matematicamente</li>
+        <li>[ ] CEP coerente com UF/cidade</li>
+        <li>[ ] telefone com DDD valido</li>
+        <li>[ ] sem sequencias obvias e sem digitos repetidos</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GherkinFlow - Cenarios BDD</title>
+  <style>
+    :root {
+      --bg: #F0F5FA;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --brand: linear-gradient(135deg, #9A1BFF 0%, #7B1CE5 40%, #4F46E5 100%);
+    }
+    body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { width: min(1300px, 94vw); margin: 22px auto; }
+    .hero { background: var(--brand); color: #fff; border-radius: 12px; padding: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #F8FAFC; }
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Cenarios BDD - GherkinFlow</h1>
+      <p>Projeto: <strong>[PROJETO]</strong> | Versao: <strong>v1</strong> | Referencia visual: <strong>Gherkin_Cenarios_Next.xlsx</strong></p>
+    </section>
+
+    <section class="card">
+      <h2>Resumo</h2>
+      <p class="muted">Ajuste as colunas conforme o padrao da planilha de referencia quando necessario.</p>
+      <table>
+        <thead>
+          <tr><th>Tipo</th><th>Qtd</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Positivo</td><td>[XX]</td></tr>
+          <tr><td>Negativo</td><td>[XX]</td></tr>
+          <tr><td>Regressivo</td><td>[XX]</td></tr>
+          <tr><td>Edge</td><td>[XX]</td></tr>
+          <tr><td><strong>Total</strong></td><td><strong>[XX]</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>KPI do GherkinFlow (obrigatorio)</h2>
+      <table>
+        <thead>
+          <tr><th>KPI</th><th>Formula</th><th>Resultado</th><th>Meta</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Conversao do plano para BDD</td><td>cenarios convertidos / cenarios do plano</td><td>[XX%]</td><td>100%</td></tr>
+          <tr><td>Rastreabilidade tecnica</td><td>cenarios com referencia tecnica / total</td><td>[XX%]</td><td>>= 95%</td></tr>
+          <tr><td>Cenarios sem ambiguidade</td><td>cenarios aprovados na revisao / total</td><td>[XX%]</td><td>>= 90%</td></tr>
+          <tr><td>Prontidao para DataForge</td><td>cenarios com campos suficientes / total</td><td>[XX%]</td><td>>= 95%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Tabela de cenarios (padrao para handoff)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Tipo</th>
+            <th>Feature</th>
+            <th>Dado</th>
+            <th>Quando</th>
+            <th>Entao</th>
+            <th>E</th>
+            <th>Prioridade</th>
+            <th>Referencia tecnica</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>R-01</td>
+            <td>Positivo</td>
+            <td>[Feature]</td>
+            <td>[Contexto]</td>
+            <td>[Acao]</td>
+            <td>[Resultado]</td>
+            <td>[Complemento ou -]</td>
+            <td>Alta</td>
+            <td>[arquivo + funcao + endpoint]</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

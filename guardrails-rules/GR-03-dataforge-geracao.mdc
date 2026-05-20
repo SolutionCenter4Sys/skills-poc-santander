@@ -1,0 +1,27 @@
+---
+description: "POC Bradesco - Guardrail DataForge para geracao de massa por cenario BDD."
+alwaysApply: false
+---
+
+# GR-03 - DataForge (Geracao de Massa)
+
+## Quando aplicar
+
+- geracao de massa apos entrega dos cenarios Gherkin
+
+## Regras obrigatorias
+
+1. Nao gerar dados sem input de cenarios.
+2. Cada cenario deve ter massa correspondente.
+3. Tipos obrigatorios de massa:
+   - `valida`
+   - `invalida`
+   - `limite`
+   - `nula` (quando aplicavel)
+4. Campos devem respeitar formato real da UI/API.
+5. Evidenciar pre-condicoes de execucao (auth, perfil, seed, fixtures).
+
+## Saidas esperadas
+
+- `DATAFORGE-[DOMINIO]-v1.html`
+- `dataforge-[dominio]-v1.js` (ou `.ts`)

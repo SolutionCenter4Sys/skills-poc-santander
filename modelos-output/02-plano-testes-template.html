@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QA Master - Plano de Testes</title>
+  <style>
+    :root {
+      --bg: #F0F5FA;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --brand: linear-gradient(135deg, #9A1BFF 0%, #7B1CE5 40%, #4F46E5 100%);
+      --ok: #16A34A;
+      --warn: #F59E0B;
+      --risk: #DC2626;
+    }
+    body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { width: min(1200px, 92vw); margin: 22px auto; }
+    .hero { background: var(--brand); color: #fff; border-radius: 12px; padding: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-top: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+    .metric { border: 1px solid var(--border); border-radius: 10px; padding: 10px; background: #fff; }
+    .metric strong { font-size: 28px; display: block; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #F8FAFC; }
+    .badge { border: 1px solid; border-radius: 999px; padding: 2px 8px; font-size: 12px; }
+    .ok { color: var(--ok); border-color: var(--ok); }
+    .warn { color: var(--warn); border-color: var(--warn); }
+    .risk { color: var(--risk); border-color: var(--risk); }
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Plano de Testes - QA Master</h1>
+      <p>Projeto: <strong>[PROJETO]</strong> | Dominio: <strong>[DOMINIO]</strong> | Versao: <strong>v1</strong></p>
+    </section>
+
+    <section class="card">
+      <h2>Indicadores do plano</h2>
+      <div class="grid">
+        <div class="metric"><span class="muted">Total de cenarios</span><strong>[XX]</strong></div>
+        <div class="metric"><span class="muted">Risco alto</span><strong>[XX]</strong></div>
+        <div class="metric"><span class="muted">Regressivos</span><strong>[XX]</strong></div>
+        <div class="metric"><span class="muted">Pronto para Gherkin</span><strong>[SIM/NAO]</strong></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>KPI do plano (obrigatorio)</h2>
+      <table>
+        <thead>
+          <tr><th>KPI</th><th>Formula</th><th>Resultado</th><th>Meta</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cobertura de rastreabilidade</td><td>cenarios com referencia tecnica / total de cenarios</td><td>[XX%]</td><td>>= 95%</td></tr>
+          <tr><td>Cobertura de risco alto</td><td>riscos altos cobertos / total de riscos altos</td><td>[XX%]</td><td>100%</td></tr>
+          <tr><td>Distribuicao de cenarios</td><td>positivo x negativo x regressivo x edge</td><td>[XX/XX/XX/XX]</td><td>equilibrado</td></tr>
+          <tr><td>Prontidao para Gherkin</td><td>cenarios claros para BDD / total de cenarios</td><td>[XX%]</td><td>>= 90%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Matriz de cobertura</h2>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Tipo</th><th>Cenario</th><th>Prioridade</th><th>Referencia tecnica</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>R-01</td><td><span class="badge ok">Positivo</span></td><td>[Descricao]</td><td>Alta</td><td>[arquivo + funcao + endpoint]</td></tr>
+          <tr><td>N-01</td><td><span class="badge risk">Negativo</span></td><td>[Descricao]</td><td>Alta</td><td>[arquivo + funcao + endpoint]</td></tr>
+          <tr><td>RG-01</td><td><span class="badge warn">Regressivo</span></td><td>[Descricao]</td><td>Media</td><td>[arquivo + funcao + endpoint]</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>DoR (Definition of Ready)</h2>
+      <ul>
+        <li>[ ] todos os cenarios com ID unico</li>
+        <li>[ ] riscos altos cobertos por regressao</li>
+        <li>[ ] rastreabilidade tecnica completa</li>
+        <li>[ ] handoff para GherkinFlow definido</li>
+        <li>[ ] handoff para DataForge definido</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

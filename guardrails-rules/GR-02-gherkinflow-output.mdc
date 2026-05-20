@@ -1,0 +1,34 @@
+---
+description: "POC Bradesco - Guardrail de output GherkinFlow com padrao rastreavel e aderente ao modelo de cenarios."
+alwaysApply: false
+---
+
+# GR-02 - GherkinFlow (Formato de Output)
+
+## Quando aplicar
+
+- geracao de cenarios BDD a partir do plano de testes
+- consolidacao dos cenarios para uso do DataForge
+
+## Regras obrigatorias
+
+1. Linguagem de negocio (evitar termos tecnicos nas colunas de negocio).
+2. Estrutura minima por cenario:
+   - ID
+   - Feature
+   - Dado
+   - Quando
+   - Entao
+   - E
+   - Referencia tecnica
+3. Manter rastreabilidade 1:1 com plano de testes.
+4. Cobrir tipos: `Positivo`, `Negativo`, `Regressivo`, `Edge`.
+5. Saida principal em HTML alinhada ao modelo `Gherkin_Cenarios_Next.xlsx`.
+6. Gerar tambem saida `.xlsx` no mesmo formato do template oficial.
+7. Para gerar o `.xlsx`, usar `frontend/DEMO/POC-BRADESCO-QA/tools/export-gherkin-excel.ps1`.
+
+## Proibido
+
+- cenario sem ID
+- cenario sem referencia tecnica
+- mistura de mais de uma regra de negocio no mesmo cenario
